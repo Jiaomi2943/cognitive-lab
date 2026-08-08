@@ -1,0 +1,183 @@
+/* ═══════════════ 全局 ═══════════════ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --blue: #3b6df0;
+    --blue-hover: #2953d0;
+    --green: #22c55e;
+    --red: #ef4444;
+    --bg: #f8f9fb;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --radius: 12px;
+    --shadow: 0 1px 3px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.04);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+                 "Noto Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* ═══════════════ 导航栏 ═══════════════ */
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    position: sticky; top: 0; z-index: 100;
+}
+.nav-brand { font-size: 18px; font-weight: 700; color: var(--blue); }
+.nav-info  { font-size: 13px; color: var(--text-muted); }
+
+/* ═══════════════ 视图切换 ═══════════════ */
+.view { display: none; }
+.view.active { display: flex; justify-content: center; align-items: flex-start; padding: 40px 20px; }
+
+/* ═══════════════ 卡片 ═══════════════ */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 40px;
+    max-width: 640px; width: 100%;
+    text-align: center;
+}
+
+h1 { font-size: 28px; margin-bottom: 6px; }
+h2 { font-size: 22px; margin-bottom: 18px; }
+.subtitle { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
+
+/* ═══════════════ 表单 ═══════════════ */
+.form-group { margin-bottom: 24px; text-align: left; }
+.form-group label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+#pid-input {
+    width: 100%; padding: 12px 16px;
+    border: 2px solid var(--border); border-radius: 8px;
+    font-size: 16px; outline: none; transition: border-color .2s;
+}
+#pid-input:focus { border-color: var(--blue); }
+
+/* ═══════════════ 任务选择 ═══════════════ */
+.task-options { display: flex; gap: 12px; }
+.task-btn {
+    flex: 1; padding: 20px 16px;
+    border: 2px solid var(--border); border-radius: 10px;
+    background: var(--card); cursor: pointer;
+    text-align: center; transition: all .2s;
+    display: flex; flex-direction: column; gap: 6px; align-items: center;
+}
+.task-btn:hover { border-color: var(--blue); background: #eef2ff; }
+.task-btn.selected { border-color: var(--blue); background: #eef2ff; box-shadow: 0 0 0 3px rgba(59,109,240,.15); }
+.task-icon  { font-size: 32px; }
+.task-label { font-size: 15px; font-weight: 700; }
+.task-desc  { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+/* ═══════════════ 按钮 ═══════════════ */
+.btn-primary {
+    padding: 14px 40px; font-size: 16px; font-weight: 600;
+    background: var(--blue); color: #fff;
+    border: none; border-radius: 8px; cursor: pointer;
+    transition: background .2s, opacity .2s;
+}
+.btn-primary:hover:not(:disabled) { background: var(--blue-hover); }
+.btn-primary:disabled { opacity: .4; cursor: not-allowed; }
+
+.btn-secondary {
+    padding: 10px 24px; font-size: 14px; font-weight: 500;
+    background: #fff; color: var(--blue);
+    border: 2px solid var(--blue); border-radius: 8px; cursor: pointer;
+    transition: all .2s;
+}
+.btn-secondary:hover { background: #eef2ff; }
+
+.error-msg { color: var(--red); font-size: 13px; margin-top: 8px; min-height: 20px; }
+
+/* ═══════════════ 指导语 ═══════════════ */
+.instructions-card { text-align: left; line-height: 1.8; }
+.instructions-card h3 { margin: 16px 0 8px; font-size: 16px; }
+.instructions-card ul { padding-left: 20px; margin-bottom: 12px; }
+.instructions-card li { font-size: 14px; color: var(--text-muted); margin-bottom: 4px; }
+.instructions-card .demo-area {
+    margin: 16px 0; text-align: center;
+    padding: 24px; background: #f1f5f9; border-radius: 8px;
+}
+.instructions-card .btn-primary { margin-top: 20px; display: block; width: 100%; text-align: center; }
+
+/* ═══════════════ 实验界面 ═══════════════ */
+.experiment-container {
+    max-width: 560px; width: 100%; text-align: center;
+}
+.exp-header {
+    display: flex; justify-content: space-between;
+    padding: 10px 0; font-size: 14px; color: var(--text-muted);
+    margin-bottom: 8px;
+}
+.canvas-wrapper {
+    background: #0f172a; border-radius: var(--radius);
+    display: inline-block; line-height: 0;
+}
+#stimulus-canvas { display: block; }
+
+.response-area {
+    display: flex; gap: 16px; justify-content: center;
+    margin-top: 20px;
+}
+.response-area.hidden, .feedback-area.hidden { display: none; }
+
+.resp-btn {
+    padding: 16px 36px; font-size: 18px; font-weight: 700;
+    border: 2px solid var(--border); border-radius: 10px;
+    background: #fff; cursor: pointer; transition: all .15s;
+    min-width: 140px;
+}
+.resp-btn:hover { border-color: var(--blue); background: #eef2ff; }
+.resp-btn:active { transform: scale(.96); }
+
+.feedback-area {
+    margin-top: 12px; font-size: 20px; font-weight: 700; min-height: 32px;
+}
+.exp-hint {
+    font-size: 13px; color: var(--text-muted); margin-top: 16px;
+}
+
+/* ═══════════════ 结果页 ═══════════════ */
+.results-card { max-width: 900px; text-align: left; }
+.results-summary {
+    display: flex; gap: 20px; justify-content: center; margin-bottom: 28px;
+}
+.stat-tile {
+    text-align: center; padding: 16px 28px;
+    background: #f1f5f9; border-radius: 8px; flex: 1; max-width: 200px;
+}
+.stat-value { font-size: 28px; font-weight: 800; color: var(--blue); }
+.stat-label { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+.chart-row {
+    display: flex; gap: 24px; flex-wrap: wrap;
+}
+.chart-box {
+    flex: 1; min-width: 300px; background: #f8fafc;
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 16px; margin-bottom: 16px;
+}
+.chart-box h3 { font-size: 14px; margin-bottom: 8px; color: var(--text-muted); }
+
+.results-actions {
+    display: flex; gap: 12px; justify-content: center; margin-top: 24px;
+}
+
+/* ═══════════════ 响应式 ═══════════════ */
+@media (max-width: 700px) {
+    .task-options { flex-direction: column; }
+    .card { padding: 24px; }
+    .chart-row { flex-direction: column; }
+}

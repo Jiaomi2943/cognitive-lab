@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognitive Lab — 在线认知实验平台</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════ 导航栏 ═══════════════ -->
+<nav id="navbar">
+    <span class="nav-brand">🧠 Cognitive Lab</span>
+    <span class="nav-info" id="nav-info"></span>
+</nav>
+
+<!-- ═══════════════ 视图容器 ═══════════════ -->
+<main id="app">
+
+    <!-- ── 视图 1：欢迎页 ── -->
+    <section id="view-welcome" class="view active">
+        <div class="card welcome-card">
+            <h1>🧪 认知实验平台</h1>
+            <p class="subtitle">时间辨别 · 位置辨别 ｜ 实时心理物理曲线 ｜ AI 模型对比</p>
+            <div class="form-group">
+                <label for="pid-input">参与者 ID</label>
+                <input type="text" id="pid-input" placeholder="输入你的编号，如 S001" autocomplete="off">
+            </div>
+            <div class="form-group">
+                <label>选择实验任务</label>
+                <div class="task-options">
+                    <button class="task-btn" data-task="TimeDiscrim" onclick="selectTask('TimeDiscrim', this)">
+                        <span class="task-icon">⏱️</span>
+                        <span class="task-label">时间辨别</span>
+                        <span class="task-desc">判断刺激呈现的时长是"短"还是"长"</span>
+                    </button>
+                    <button class="task-btn" data-task="LocDiscrim" onclick="selectTask('LocDiscrim', this)">
+                        <span class="task-icon">📍</span>
+                        <span class="task-label">位置辨别</span>
+                        <span class="task-desc">判断刺激出现在圆周上的哪个位置</span>
+                    </button>
+                </div>
+            </div>
+            <button id="btn-start" class="btn-primary" disabled onclick="goToInstructions()">
+                开始实验 →
+            </button>
+            <p id="welcome-error" class="error-msg"></p>
+        </div>
+    </section>
+
+    <!-- ── 视图 2：指导语 ── -->
+    <section id="view-instructions" class="view">
+        <div class="card instructions-card">
+            <h2 id="instr-title"></h2>
+            <div id="instr-body"></div>
+            <button class="btn-primary" onclick="startExperiment()">我准备好了，开始 →</button>
+        </div>
+    </section>
+
+    <!-- ── 视图 3：实验 ── -->
+    <section id="view-experiment" class="view">
+        <div class="experiment-container">
+            <div class="exp-header">
+                <span id="exp-progress">试次 1 / 50</span>
+                <span id="exp-accuracy">--</span>
+            </div>
+            <div class="canvas-wrapper">
+                <canvas id="stimulus-canvas" width="500" height="500"></canvas>
+            </div>
+            <div id="response-area" class="response-area hidden">
+                <button class="resp-btn" id="resp-btn-0"></button>
+                <button class="resp-btn" id="resp-btn-1"></button>
+            </div>
+            <div id="feedback-area" class="feedback-area hidden"></div>
+            <p class="exp-hint">请根据屏幕上出现的刺激做出判断</p>
+        </div>
+    </section>
+
+    <!-- ── 视图 4：结果 ── -->
+    <section id="view-results" class="view">
+        <div class="card results-card">
+            <h2>📊 实验结果</h2>
+            <div id="results-summary" class="results-summary"></div>
+            <div class="chart-row">
+                <div class="chart-box">
+                    <h3>你的心理物理曲线</h3>
+                    <canvas id="chart-human"></canvas>
+                </div>
+                <div class="chart-box" id="chart-rnn-box">
+                    <h3>🤖 RNN 模型对比</h3>
+                    <canvas id="chart-rnn"></canvas>
+                </div>
+            </div>
+            <div class="results-actions">
+                <button class="btn-secondary" onclick="downloadCSV()">📥 导出 CSV</button>
+                <button class="btn-secondary" onclick="restartExperiment()">🔄 再做一次</button>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="/static/experiment.js"></script>
+</body>
+</html>
