@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>焦汨 — 用户研究 / 数据分析 简历</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --primary: #2563eb;
+    --primary-light: #eff6ff;
+    --text: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --tag-bg: #f1f5f9;
+    --tag-text: #475569;
+    --accent: #0891b2;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans SC', -apple-system, sans-serif;
+    background: #f1f5f9;
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .resume {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--card);
+    box-shadow: 0 4px 24px rgba(0,0,0,.08), 0 1px 4px rgba(0,0,0,.04);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);
+    color: #fff;
+    padding: 40px 48px 32px;
+  }
+  .header h1 { font-size: 32px; font-weight: 700; letter-spacing: 2px; margin-bottom: 4px; }
+  .header .subtitle { font-size: 15px; font-weight: 400; opacity: .85; margin-bottom: 16px; }
+  .header .contact-row {
+    display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; opacity: .8;
+  }
+  .header .contact-row span { display: flex; align-items: center; gap: 5px; }
+  .header a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); }
+  .header a:hover { border-bottom-color: #fff; }
+
+  /* ── Body ── */
+  .body { padding: 32px 48px 40px; }
+
+  .section { margin-bottom: 28px; }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    font-size: 13px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--primary);
+    padding-bottom: 8px; border-bottom: 2px solid var(--primary);
+    margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+  }
+  .section-title .icon { font-size: 16px; }
+
+  /* ── Experience Items ── */
+  .item { margin-bottom: 18px; }
+  .item:last-child { margin-bottom: 0; }
+  .item-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+  .item-title { font-size: 15px; font-weight: 600; color: var(--text); }
+  .item-sub { font-size: 13px; color: var(--text-secondary); font-weight: 500; }
+  .item-date { font-size: 12px; color: var(--text-muted); white-space: nowrap; }
+  .item-desc { font-size: 13px; color: var(--text-secondary); margin-top: 4px; padding-left: 0; }
+  .item-desc ul { list-style: none; }
+  .item-desc li { position: relative; padding-left: 16px; margin-bottom: 3px; }
+  .item-desc li::before { content: '•'; position: absolute; left: 0; color: var(--primary); font-weight: 700; }
+
+  /* ── Tags ── */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    display: inline-block; padding: 4px 12px;
+    font-size: 12px; font-weight: 500;
+    background: var(--tag-bg); color: var(--tag-text);
+    border-radius: 4px; white-space: nowrap;
+  }
+  .tag.primary { background: var(--primary-light); color: var(--primary); }
+
+  /* ── Two column ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  /* ── Print ── */
+  @media print {
+    body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .resume { max-width: 100%; margin: 0; box-shadow: none; border-radius: 0; }
+    .body { padding: 24px 36px 32px; }
+    .header { padding: 28px 36px 24px; }
+  }
+
+  @media (max-width: 600px) {
+    .resume { margin: 0; border-radius: 0; }
+    .header, .body { padding: 24px 20px; }
+    .two-col { grid-template-columns: 1fr; }
+    .header h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="resume">
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <div class="header">
+    <h1>焦 汨</h1>
+    <div class="subtitle">用户研究员 / 数据分析师 · 认知心理学背景</div>
+    <div class="contact-row">
+      <span>📧 736605450@qq.com</span>
+      <span>📱 13694952943</span>
+      <span>🔗 <a href="https://github.com/Jiaomi2943" target="_blank">github.com/Jiaomi2943</a></span>
+      <span>📍 重庆 · 北碚</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ BODY ═══════════ -->
+  <div class="body">
+
+    <!-- 教育背景 -->
+    <div class="section">
+      <div class="section-title"><span class="icon">🎓</span> 教育背景</div>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">西南大学 · 心理学部</span>
+          <span class="item-date">2024 — 2027（预期）</span>
+        </div>
+        <div class="item-sub">应用心理学 硕士 · 认知心理学方向</div>
+        <div class="item-desc"><ul>
+          <li>主修课程：认知神经科学、心理统计学、实验设计与研究方法、脑电数据分析</li>
+          <li>研究方向：时间选择性注意的认知神经机制，结合行为实验与 EEG 技术</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- 实习经历 -->
+    <div class="section">
+      <div class="section-title"><span class="icon">💼</span> 实习经历</div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">鹭研数据</span>
+          <span class="item-date">2025.09 — 至今</span>
+        </div>
+        <div class="item-sub">数据分析师 · 远程兼职</div>
+        <div class="item-desc"><ul>
+          <li>独立完成问卷设计、数据收集与信效度分析（Cronbach's α、探索性因子分析），撰写数据报告</li>
+          <li>使用 SPSS 和 Python 进行描述性统计、差异检验与回归分析，为客户提供可落地的数据洞察</li>
+          <li>远程协作环境下自主管理多项目进度，确保交付质量与时效</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <!-- 项目经历 -->
+    <div class="section">
+      <div class="section-title"><span class="icon">🚀</span> 项目经历</div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">UX Research Agent — AI 驱动的用户研究智能体</span>
+          <span class="item-date">2026</span>
+        </div>
+        <div class="item-sub">独立开发 · Coze 平台</div>
+        <div class="item-desc"><ul>
+          <li>基于 Coze 平台搭建用户研究辅助智能体，覆盖研究设计偏差检查、访谈提纲生成、定性编码初筛等用研全流程</li>
+          <li>结合认知心理学方法论（认知偏差识别、双过程理论、源监控理论）设计 AI 输出的质量校验逻辑</li>
+          <li>支持用研知识库检索，实现历史研究发现的结构化存储与自然语言查询</li>
+        </ul></div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag primary">Coze</span><span class="tag">LLM Prompt Engineering</span><span class="tag">RAG</span><span class="tag">用户研究</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Cognitive Lab — 在线认知实验平台</span>
+          <span class="item-date">2026</span>
+        </div>
+        <div class="item-sub">独立全栈开发</div>
+        <div class="item-desc"><ul>
+          <li>设计并实现了时间辨别与位置辨别双范式在线实验，基于 HTML5 Canvas 实现毫秒级刺激呈现与反应时采集</li>
+          <li>集成心理物理曲线拟合（累积高斯模型），自动估计 50% 阈值（PSE），实时可视化被试行为数据</li>
+          <li>后端加载 PyTorch 训练的循环神经网络模型，实现人类 vs AI 的行为对比分析</li>
+          <li>一键 CSV 数据导出，支持完整的实验数据追溯与进一步统计分析</li>
+        </ul></div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag primary">Python/Flask</span><span class="tag">JavaScript Canvas</span><span class="tag">PyTorch</span><span class="tag">Chart.js</span><span class="tag">SQLite</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">TimeLocRNN — 时间/位置辨别的循环神经网络模型</span>
+          <span class="item-date">2025 — 2026</span>
+        </div>
+        <div class="item-sub">计算认知神经科学 · Python / MATLAB</div>
+        <div class="item-desc"><ul>
+          <li>构建 E/I（兴奋/抑制）Leaky RNN 模型，模拟人类在时间辨别与位置辨别任务中的行为与神经表征</li>
+          <li>使用 PCA 和神经元消融实验，揭示时间编码与位置编码在循环网络中的双重分离表征</li>
+          <li>通过参数操纵实验（位置平移、时距平移、噪声调制、标签互换）系统检验模型鲁棒性</li>
+          <li>以第一作者撰写论文并投稿至 British Journal of Psychology（BJP），目前已完成一轮返修</li>
+        </ul></div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag primary">PyTorch</span><span class="tag">MATLAB</span><span class="tag">PCA</span><span class="tag">计算建模</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">大创项目 — 医方信任对医务工作者工作投入的影响机制及干预方案初探</span>
+          <span class="item-date">2023 — 2024</span>
+        </div>
+        <div class="item-sub">国家级大学生创新创业训练计划 · 核心成员</div>
+        <div class="item-desc"><ul>
+          <li>负责半结构化访谈提纲设计与材料收集，对医患双方进行深度访谈，运用主题分析法提取影响信任关系的关键维度</li>
+          <li>主导项目申报书的撰写与答辩材料准备，项目获国家级立项</li>
+          <li>参与问卷编制、线上发放与回收（有效问卷 200+），使用 SPSS 进行信效度分析与回归建模</li>
+        </ul></div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag">深度访谈</span><span class="tag">问卷设计</span><span class="tag">SPSS</span><span class="tag">主题分析</span><span class="tag">项目申报</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">社交网站群聊情境与情绪社会分享对反馈意愿的影响</span>
+          <span class="item-date">2023</span>
+        </div>
+        <div class="item-sub">第一作者 · 含弘杯学术科技竞赛参赛论文</div>
+        <div class="item-desc"><ul>
+          <li>设计 2×2 混合实验，操纵群聊情境（公开/私密）与情绪分享类型，测量被试的反馈意愿</li>
+          <li>独立完成实验编程（E-Prime）、数据采集与分析，撰写完整学术论文</li>
+        </ul></div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag">实验设计</span><span class="tag">E-Prime</span><span class="tag">方差分析</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 专业技能 -->
+    <div class="section">
+      <div class="section-title"><span class="icon">🛠</span> 专业能力</div>
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px;">研究方法</div>
+          <div class="tags">
+            <span class="tag primary">实验设计</span><span class="tag primary">问卷编制与分析</span>
+            <span class="tag">深度访谈</span><span class="tag">认知访谈</span>
+            <span class="tag">可用性测试</span><span class="tag">心理物理法</span>
+            <span class="tag">主题分析</span><span class="tag">行为实验</span>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px;">数据分析</div>
+          <div class="tags">
+            <span class="tag primary">SPSS</span><span class="tag primary">MATLAB + EEGLAB</span>
+            <span class="tag">Python</span><span class="tag">信效度分析</span>
+            <span class="tag">因素分析</span><span class="tag">回归分析</span>
+            <span class="tag">脑电数据预处理</span>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px;">AI & 技术工具</div>
+          <div class="tags">
+            <span class="tag primary">Coze 智能体搭建</span><span class="tag">LLM Prompt Engineering</span>
+            <span class="tag">PyTorch</span><span class="tag">E-Prime</span>
+            <span class="tag">JavaScript</span><span class="tag">Flask</span>
+            <span class="tag">SQL</span><span class="tag">Git</span>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px;">领域知识</div>
+          <div class="tags">
+            <span class="tag primary">认知心理学</span><span class="tag">认知偏差</span>
+            <span class="tag">心智模型</span><span class="tag">注意机制</span>
+            <span class="tag">时间知觉</span><span class="tag">加工流畅性</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 论文 -->
+    <div class="section">
+      <div class="section-title"><span class="icon">📄</span> 学术成果</div>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Temporal selective attention inhibits early perceptual processing: electrophysiological evidence for a gain control mechanism in the temporal dimension</span>
+        </div>
+        <div class="item-sub">第一作者 · 投稿 British Journal of Psychology（BJP）· 已完成一轮返修</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
